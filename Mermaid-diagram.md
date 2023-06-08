@@ -4,6 +4,4 @@ flowchart LR
   B --> C(Evalueer Github)
   C --> D(Neem afscheid van ADO)
   C --> E(Blijf bij ADO)
-***
-
 ```
